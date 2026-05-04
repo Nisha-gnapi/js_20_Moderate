@@ -1,0 +1,56 @@
+body {
+
+    font-family: Arial;
+
+    padding: 20px;
+
+    background: #f4f4f4;
+}
+
+#summary {
+
+    margin-bottom: 20px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+#dashboard {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 20px;
+}
+
+.card {
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background: white;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.success {
+
+    border-left: 6px solid green;
+}
+
+.error {
+
+    border-left: 6px solid red;
+}
+
+button {
+
+    padding: 10px 15px;
+
+    margin-bottom: 20px;
+
+    cursor: pointer;
+}

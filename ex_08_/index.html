@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SessionStorage Draft Saver</title>
+
+</head>
+
+<body>
+
+    <h1>Job Application Form</h1>
+
+    <!-- banner -->
+
+    <div id="banner"></div>
+
+    <!-- form -->
+
+    <form id="jobForm">
+
+        <!-- full name -->
+
+        <input
+            type="text"
+            id="fullName"
+            placeholder="Full Name"
+        >
+
+        <div id="nameError"></div>
+
+
+        <!-- email -->
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email"
+        >
+
+        <div id="emailError"></div>
+
+
+        <!-- phone -->
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Phone Number"
+        >
+
+
+        <!-- position -->
+
+        <select id="position">
+
+            <option value="">
+                Select Position
+            </option>
+
+            <option>
+                Frontend Developer
+            </option>
+
+            <option>
+                Backend Developer
+            </option>
+
+            <option>
+                Full Stack Developer
+            </option>
+
+            <option>
+                UI/UX Designer
+            </option>
+
+            <option>
+                DevOps Engineer
+            </option>
+
+        </select>
+
+        <div id="positionError"></div>
+
+
+        <!-- cover letter -->
+
+        <textarea
+            id="coverLetter"
+            placeholder="Cover Letter"
+        ></textarea>
+
+
+        <!-- portfolio -->
+
+        <input
+            type="url"
+            id="portfolioUrl"
+            placeholder="Portfolio URL"
+        >
+
+
+        <!-- submit -->
+
+        <button type="submit">
+
+            Submit Application
+
+        </button>
+
+    </form>
+
+    <!-- js -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

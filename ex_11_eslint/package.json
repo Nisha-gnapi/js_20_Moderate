@@ -1,0 +1,26 @@
+{
+  "name": "ex_11_eslint",
+  "version": "1.0.0",
+
+  "type": "module",
+
+  "scripts": {
+
+    "start": "node src/index.js",
+
+    "lint": "eslint src/",
+
+    "lint:fix": "eslint src/ --fix",
+
+    "format": "echo Formatting... (placeholder)",
+
+    "check": "npm run lint && npm run start"
+
+  },
+
+  "devDependencies": {
+
+    "eslint": "^10.3.0"
+
+  }
+}

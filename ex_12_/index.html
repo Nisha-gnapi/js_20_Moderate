@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Debounce From Scratch</title>
+
+</head>
+
+<body>
+
+    <h1>Debounce Demo</h1>
+
+
+    <!-- ================================= -->
+    <!-- Scenario 1 -->
+    <!-- ================================= -->
+
+    <h2>Scenario 1 — Window Resize</h2>
+
+    <p>
+
+        Resize Triggered:
+
+        <span id="resizeTriggered">
+
+            0
+
+        </span>
+
+    </p>
+
+    <p>
+
+        Resize Executed:
+
+        <span id="resizeExecuted">
+
+            0
+
+        </span>
+
+    </p>
+
+    <p id="windowSize"></p>
+
+
+    <hr>
+
+
+    <!-- ================================= -->
+    <!-- Scenario 2 -->
+    <!-- ================================= -->
+
+    <h2>Scenario 2 — Search Autocomplete</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search user..."
+    >
+
+    <p id="loading"></p>
+
+    <ul id="results"></ul>
+
+
+    <hr>
+
+
+    <!-- ================================= -->
+    <!-- Scenario 3 -->
+    <!-- ================================= -->
+
+    <h2>Scenario 3 — Button Spam Guard</h2>
+
+    <button id="submitBtn">
+
+        Submit
+
+    </button>
+
+    <p id="submitStatus"></p>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

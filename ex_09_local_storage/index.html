@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leaderboard</title>
+
+</head>
+
+<body>
+
+    <h1>Leaderboard</h1>
+
+
+    <!-- form -->
+
+    <form id="scoreForm">
+
+        <input
+            type="text"
+            id="playerName"
+            placeholder="Player Name"
+            required
+        >
+
+
+        <input
+            type="number"
+            id="playerScore"
+            placeholder="Score"
+            min="0"
+            max="9999"
+            required
+        >
+
+
+        <button type="submit">
+
+            Add Score
+
+        </button>
+
+    </form>
+
+
+    <!-- search -->
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Player"
+    >
+
+
+    <!-- clear -->
+
+    <button id="clearBtn">
+
+        Clear Leaderboard
+
+    </button>
+
+
+    <!-- leaderboard -->
+
+    <div id="leaderboard"></div>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

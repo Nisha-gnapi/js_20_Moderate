@@ -1,0 +1,9 @@
+{
+  "name": "ex_10_es_module",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js",
+    "docs": "node -e \"import('./index.js').then(m=>console.log(Object.keys(m)))\""
+  }
+}
