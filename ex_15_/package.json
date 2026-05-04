@@ -1,0 +1,13 @@
+{
+  "name": "ex_15_git_workflow",
+  "version": "1.0.0",
+  "description": "Git Feature Branch Workflow Demo",
+  "main": "string-utils.js",
+  "type": "module",
+  "scripts": {
+    "start": "node string-utils.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
